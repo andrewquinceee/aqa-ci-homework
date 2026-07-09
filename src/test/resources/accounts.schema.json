@@ -28,9 +28,10 @@
         "type": "integer",
         "default": 0
       },
-      "currency": {
-        "type": "string"
-      }
+   "currency": {
+  "type": "string",
+  "enum": ["RUB", "USD"]
+}
     }
   }
 }
